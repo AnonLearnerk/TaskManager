@@ -1,0 +1,11 @@
+
+Cristine Mae S. Lafable
+
+Reflection on Task Manager Development
+
+This activity wasn’t just about following instructions; 
+it gave me confidence that I can actually build something 
+on my own with React. It also showed me how breaking down 
+problems and thinking in components makes coding easier. 
+I know it’s a small project, but it already makes me excited 
+to try more complex ones.
